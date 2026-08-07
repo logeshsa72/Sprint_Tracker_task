@@ -1,0 +1,55 @@
+# ---- Dependencies ----
+node_modules/
+**/node_modules/
+.pnpm-store/
+
+# ---- Environment variables (NEVER commit secrets) ----
+.env
+.env.*
+!.env.example
+!.env.local.example
+apps/api/.env
+apps/api/.env.*
+!apps/api/.env.example
+apps/web/.env.local
+apps/web/.env.local.*
+!apps/web/.env.local.example
+
+# ---- Build outputs ----
+dist/
+build/
+apps/api/dist/
+apps/web/.next/
+apps/web/out/
+*.tsbuildinfo
+
+# ---- Prisma ----
+apps/api/prisma/migrations/dev/
+# (keep committed migrations if you use `prisma migrate`; this only ignores local dev artifacts)
+
+# ---- Logs ----
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Testing / coverage ----
+coverage/
+.nyc_output/
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ---- Misc ----
+*.pid
+*.seed
+*.pid.lock
+.turbo/
+.vercel/
+.cache/

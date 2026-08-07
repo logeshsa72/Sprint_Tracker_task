@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-base-950 text-ink-100;
+  font-feature-settings: 'ss01' on, 'ss02' on;
+}
+
+::selection {
+  background-color: rgba(245, 166, 35, 0.35);
+  color: #fff;
+}
+
+/* subtle ops-board dot grid, used on panel surfaces */
+.bg-panel-grid {
+  background-color: theme('colors.base.900');
+  background-image: theme('backgroundImage.dot-grid');
+  background-size: theme('backgroundSize.grid');
+}
+
+/* focus ring consistent with the amber signal accent, visible for keyboard users */
+:focus-visible {
+  outline: 2px solid theme('colors.signal.500');
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

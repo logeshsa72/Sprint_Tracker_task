@@ -1,0 +1,14 @@
+{
+  "name": "sprint-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter ./apps/* dev",
+    "api:dev": "pnpm --filter api start:dev",
+    "web:dev": "pnpm --filter web dev",
+    "install:all": "pnpm install"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
